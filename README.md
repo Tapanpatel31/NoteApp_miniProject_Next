@@ -43,11 +43,11 @@ git clone https://github.com/Tapanpatel31/NoteApp_miniProject_Next.git
 ```
 cd NoteApp_miniProject_Next/noteapp
 ```
-4. Install Dependencies
+3. Install Dependencies
 ```
 npm install
 ```
-5. Configure Environment Variables
+4. Configure Environment Variables
 
 create a .env.local file inside the noteapp directory.
 
@@ -58,11 +58,11 @@ MONGODB_URI=your_mongodb_connection_string
 
 Replace the placeholder with your actual MongoDB connection string.
 
-6. Start the Development Server
+5. Start the Development Server
 ```
 npm run dev
 ```
-7. Open in Browser
+6. Open in Browser
 
 Visit the following URL:
 ```
