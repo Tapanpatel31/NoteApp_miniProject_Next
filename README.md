@@ -3,22 +3,22 @@
 A simple and modern Note Taking Web Application built using Next.js, React, MongoDB, and Mongoose. This project is designed to provide a foundation for creating and managing notes through a web-based application.
 
 ✨ Features
-Modern UI: Simple and user-friendly interface.
-Next.js: Fast and efficient React-based application.
-MongoDB Integration: Database support using Mongoose.
-React Components: Reusable and maintainable components.
-Responsive Design: Supports different screen sizes.
-Scalable Structure: Organized foundation for future enhancements.
+1. Modern UI: Simple and user-friendly interface.
+2. Next.js: Fast and efficient React-based application.
+3. MongoDB Integration: Database support using Mongoose.
+4. React Components: Reusable and maintainable components.
+5. Responsive Design: Supports different screen sizes.
+6. Scalable Structure: Organized foundation for future enhancements.
 
 🛠️ Tech Stack
-Technology	Purpose
-Next.js 16	React framework
-React 19	Frontend library
-MongoDB	Database
-Mongoose	Database modeling
-Tailwind CSS 4	Styling
-JavaScript	Programming language
-📁 Project Structure
+1. Next.js 	    React framework
+2. React 	    Frontend library
+3. MongoDB	    Database
+4. Mongoose	    Database modeling
+5. TailwindCSS 	Styling
+6. JavaScript	Programming language
+
+📁Project Structure
 ```
 NoteApp_miniProject_Next/
 │
