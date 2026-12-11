@@ -58,11 +58,11 @@ MONGODB_URI=your_mongodb_connection_string
 
 Replace the placeholder with your actual MongoDB connection string.
 
-5. Start the Development Server
+6. Start the Development Server
 ```
 npm run dev
 ```
-6. Open in Browser
+7. Open in Browser
 
 Visit the following URL:
 ```
